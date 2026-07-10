@@ -1,0 +1,55 @@
+{
+  "name": "timesuggest",
+  "version": "1.0.0",
+  "description": "Fast natural-language date/time suggestions for remind, snooze, and schedule UIs. Zero dependencies.",
+  "license": "MIT",
+  "author": "Jono Bryan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jobryan/timesuggest.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jobryan/timesuggest/issues"
+  },
+  "homepage": "https://github.com/jobryan/timesuggest#readme",
+  "keywords": [
+    "date",
+    "time",
+    "natural-language",
+    "nlp",
+    "suggest",
+    "autocomplete",
+    "remind",
+    "snooze",
+    "schedule",
+    "typeahead",
+    "parser"
+  ],
+  "type": "module",
+  "main": "./src/index.cjs",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "require": "./src/index.cjs",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/index.js",
+    "src/index.cjs",
+    "src/index.d.ts",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/suggest.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false
+}
