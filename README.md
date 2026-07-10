@@ -103,7 +103,7 @@ npm test          # 149 fixtures via node:test
 
 ## Origin
 
-Extracted from [LiteMail](https://github.com/jobryan)’s Remind Me work. Behavior is inspired by Superhuman-style remind typeahead (compact clocks, dual labels); this package is original code under MIT — not affiliated with Superhuman.
+Extracted from [LiteMail](https://github.com/jobryan/litemail)’s Remind Me work. Behavior is inspired by Superhuman-style remind typeahead (compact clocks, dual labels); this package is original code under MIT — not affiliated with Superhuman.
 
 ## License
 
