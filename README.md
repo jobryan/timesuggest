@@ -4,6 +4,8 @@ Fast natural-language **date/time suggestions** for remind, snooze, and schedule
 
 Zero dependencies. Tuned for keyboard typeahead — including compact forms like `8a`, `830`, and `thur9`.
 
+**Live demo:** [jobryan.github.io/timesuggest](https://jobryan.github.io/timesuggest/)
+
 ```bash
 npm install timesuggest
 ```
@@ -94,6 +96,17 @@ tomorrow                        FRI, 8:00 AM
 ```
 
 Use `formatted` + `sideTitle` directly.
+
+## Demo
+
+The interactive typeahead demo lives in [`docs/`](./docs/) (same dual-label UI pattern as a remind/schedule command menu).
+
+```bash
+npm run demo:sync          # copy src → docs/timesuggest.js
+open docs/index.html       # or: npx serve docs
+```
+
+GitHub Pages serves `docs/` at https://jobryan.github.io/timesuggest/
 
 ## Development
 

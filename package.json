@@ -11,7 +11,7 @@
   "bugs": {
     "url": "https://github.com/jobryan/timesuggest/issues"
   },
-  "homepage": "https://github.com/jobryan/timesuggest#readme",
+  "homepage": "https://jobryan.github.io/timesuggest/",
   "keywords": [
     "date",
     "time",
@@ -46,7 +46,8 @@
   ],
   "scripts": {
     "test": "node --test test/suggest.test.mjs",
-    "prepublishOnly": "npm test"
+    "prepublishOnly": "npm test",
+    "demo:sync": "cp src/index.js docs/timesuggest.js"
   },
   "engines": {
     "node": ">=18"
